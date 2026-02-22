@@ -1,0 +1,1323 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "SVoeX",
+      "x": 0,
+      "y": 0,
+      "name": "Landing Page",
+      "width": 1440,
+      "fill": "#000000",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "A3qC1",
+          "name": "Header",
+          "enabled": false,
+          "width": "fill_container",
+          "height": 100,
+          "fill": "#0A0A0A",
+          "padding": [
+            0,
+            80
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "w4GuJ",
+              "name": "logo",
+              "fill": "#FFFFFF",
+              "content": "STUDIO.X",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "bold",
+              "letterSpacing": 2
+            },
+            {
+              "type": "frame",
+              "id": "QwSsI",
+              "name": "nav",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sN4Tb",
+                  "fill": "#A0A0A0",
+                  "content": "Work",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "QHhLF",
+                  "fill": "#A0A0A0",
+                  "content": "Services",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "DPSPp",
+                  "fill": "#A0A0A0",
+                  "content": "Studio",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qIYm1",
+              "name": "ctaBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 100,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "33JFC",
+                  "fill": "#000000",
+                  "content": "Let's Talk",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "semibold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zlgE5",
+          "name": "Hero",
+          "enabled": false,
+          "width": "fill_container",
+          "height": 700,
+          "gap": 40,
+          "padding": 80,
+          "children": [
+            {
+              "type": "frame",
+              "id": "zNdb4",
+              "name": "heroLeft",
+              "width": 600,
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wDLZB",
+                  "name": "badge",
+                  "cornerRadius": 100,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o3iuA",
+                      "fill": "#A0A0A0",
+                      "content": "✨ Award-winning design agency",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "C2dmy",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Digital experiences that refuse to be ignored.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 64,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "xPXqg",
+                  "fill": "#A0A0A0",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Partnering with ambitious brands to create websites that convert visitors into absolute superfans.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "CkOKS",
+                  "name": "heroCtas",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p85zY",
+                      "name": "heroPrimaryCta",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 100,
+                      "padding": [
+                        18,
+                        36
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ltlTv",
+                          "fill": "#000000",
+                          "content": "Start a Project",
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "semibold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CP9bm",
+                      "name": "heroSecondaryCta",
+                      "cornerRadius": 100,
+                      "padding": [
+                        18,
+                        36
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nlkaO",
+                          "fill": "#FFFFFF",
+                          "content": "View Our Work",
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "semibold"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nUEbR",
+              "name": "heroRight",
+              "width": 500,
+              "height": 600,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1771622598590.png",
+                "mode": "fill"
+              },
+              "cornerRadius": 24
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "eVZae",
+          "name": "Services",
+          "enabled": false,
+          "width": "fill_container",
+          "fill": "#050505",
+          "layout": "vertical",
+          "gap": 80,
+          "padding": [
+            120,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Ac5RB",
+              "name": "servHeader",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x2oXj",
+                  "name": "servTitleBox",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SDPyU",
+                      "fill": "#6366F1",
+                      "content": "OUR EXPERTISE",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "bold",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "XbZiI",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Everything you need to dominate your market.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "Inter",
+                      "fontSize": 48,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "peIUH",
+              "name": "servGrid",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uGhDH",
+                  "name": "s1",
+                  "width": "fill_container",
+                  "fill": "#0A0A0A",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kUmW5",
+                      "name": "s1IconTag",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#111111",
+                      "cornerRadius": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m1zFL",
+                          "fill": "#FFFFFF",
+                          "content": "✦",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "0aFO1",
+                      "fill": "#FFFFFF",
+                      "content": "UX/UI Design",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OsPqU",
+                      "fill": "#A0A0A0",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "We design intuitive, engaging interfaces that guide users effortlessly toward your primary conversion goals.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hvymP",
+                  "name": "s2",
+                  "width": "fill_container",
+                  "fill": "#0A0A0A",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iOLjk",
+                      "name": "s2IconTag",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#111111",
+                      "cornerRadius": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "82jfn",
+                          "fill": "#FFFFFF",
+                          "content": "⚡",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "zaMoB",
+                      "fill": "#FFFFFF",
+                      "content": "Web Development",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TWmqt",
+                      "fill": "#A0A0A0",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Blazing fast, accessible, and scalable websites built with modern frameworks and robust engineering.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hW6o3",
+                  "name": "s3",
+                  "width": "fill_container",
+                  "fill": "#0A0A0A",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 32,
+                  "padding": 48,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VCsum",
+                      "name": "s3IconTag",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#111111",
+                      "cornerRadius": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ve3af",
+                          "fill": "#FFFFFF",
+                          "content": "🎯",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "LNnoE",
+                      "fill": "#FFFFFF",
+                      "content": "Brand Strategy",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gNQEp",
+                      "fill": "#A0A0A0",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Positioning, messaging, and visual identity systems that make your brand impossible to ignore.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "2Y5GV",
+          "name": "Featured Work",
+          "enabled": false,
+          "width": "fill_container",
+          "fill": "#0A0A0A",
+          "layout": "vertical",
+          "gap": 64,
+          "padding": [
+            120,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "30pqq",
+              "name": "workHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PgxCp",
+                  "fill": "#6366F1",
+                  "content": "SELECTED PROJECTS",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "bold",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "XrqMs",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Work that speaks for itself.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 48,
+                  "fontWeight": "bold"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pRUiO",
+              "name": "workGrid",
+              "width": "fill_container",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "U8aYk",
+                  "name": "w1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sSjbQ",
+                      "name": "w1Img",
+                      "width": "fill_container",
+                      "height": 400,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771622692411.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 16
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bc33i",
+                      "name": "w1Text",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VLAD7",
+                          "fill": "#FFFFFF",
+                          "content": "Nova Financial",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kiZ6E",
+                          "fill": "#A0A0A0",
+                          "content": "Web App",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hXsva",
+                  "name": "w2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RjPXG",
+                      "name": "w2Img",
+                      "width": "fill_container",
+                      "height": 400,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771622700777.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 16
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QDWLp",
+                      "name": "w2Text",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vrvCo",
+                          "fill": "#FFFFFF",
+                          "content": "Atelier Studio",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "bold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M9i7f",
+                          "fill": "#A0A0A0",
+                          "content": "E-Commerce",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PRGCT",
+          "name": "Testimonial",
+          "enabled": false,
+          "width": "fill_container",
+          "fill": "#050505",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            160,
+            80
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "iLYOU",
+              "fill": "#F59E0B",
+              "content": "★★★★★",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "WavoM",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "\"Studio X completely transformed our online presence. Our conversion rate doubled in the first month, and the brand finally matches the quality of our product. They are absolute magicians.\"",
+              "lineHeight": 1.4,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "medium"
+            },
+            {
+              "type": "frame",
+              "id": "nnFKZ",
+              "name": "qaAuthor",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Uqgdf",
+                  "fill": "#FFFFFF",
+                  "content": "Elena Rostova",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "pOj5m",
+                  "fill": "#A0A0A0",
+                  "content": "CEO, Vertex AI",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9x1Zp",
+          "name": "Footer",
+          "enabled": false,
+          "width": "fill_container",
+          "fill": "#0A0A0A",
+          "layout": "vertical",
+          "gap": 80,
+          "padding": [
+            120,
+            80,
+            40,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Tc3pJ",
+              "name": "footTop",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "STPZu",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Ready to stand out?",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 64,
+                  "fontWeight": "bold"
+                },
+                {
+                  "type": "text",
+                  "id": "MlEdk",
+                  "fill": "#A0A0A0",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Let's build something extraordinary together.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "lPHbG",
+                  "name": "footCta",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 100,
+                  "padding": [
+                    18,
+                    36
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wnLp8",
+                      "fill": "#000000",
+                      "content": "Book a Discovery Call",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2S6ML",
+              "name": "footBottom",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wqExq",
+                  "fill": "#666666",
+                  "content": "© 2026 Studio X. All rights reserved.",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "ZAlXE",
+                  "name": "footLinks",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "I2CYk",
+                      "fill": "#A0A0A0",
+                      "content": "Twitter",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vZmMm",
+                      "fill": "#A0A0A0",
+                      "content": "Dribbble",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DkPRT",
+                      "fill": "#A0A0A0",
+                      "content": "LinkedIn",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PLQRU",
+          "name": "PremiumHeader",
+          "width": "fill_container",
+          "height": 120,
+          "fill": "#000000",
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ObwU6",
+              "name": "LogoText",
+              "fill": "#FFFFFF",
+              "content": "S T U D I O . X",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "bold",
+              "letterSpacing": 4
+            },
+            {
+              "type": "frame",
+              "id": "uT59u",
+              "name": "MainNav",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VlNpI",
+                  "name": "Nav1",
+                  "fill": "#888888",
+                  "content": "Expertise",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "QA0iY",
+                  "name": "Nav2",
+                  "fill": "#888888",
+                  "content": "Selected Work",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "BGORV",
+                  "name": "Nav3",
+                  "fill": "#888888",
+                  "content": "Agency",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pH5Cv",
+              "name": "HeaderBtn",
+              "fill": "#FFFFFF",
+              "cornerRadius": 2,
+              "padding": [
+                16,
+                32
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZtB57",
+                  "name": "HeaderBtnText",
+                  "fill": "#000000",
+                  "content": "Initiate Project",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "bold",
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Lxyko",
+          "name": "PremiumHero",
+          "width": "fill_container",
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 80,
+          "padding": [
+            120,
+            80,
+            80,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "SZvQv",
+              "name": "HeroContent",
+              "width": 1000,
+              "height": 631,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x6ETk",
+                  "x": 357,
+                  "y": 0,
+                  "name": "HeroBadge",
+                  "cornerRadius": 100,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7yMuz",
+                      "name": "BadgeText",
+                      "fill": "#AAAAAA",
+                      "content": "Voted Digital Agency of the Year 2026",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "wi7nP",
+                  "x": 0,
+                  "y": 63,
+                  "name": "T1",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container(1000)",
+                  "content": "We engineer digital",
+                  "lineHeight": 1,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 96,
+                  "fontWeight": "bold",
+                  "letterSpacing": -4
+                },
+                {
+                  "type": "text",
+                  "id": "RL0hZ",
+                  "x": 0,
+                  "y": 191,
+                  "name": "T2",
+                  "fill": "#555555",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container(1000)",
+                  "content": "experiences that define",
+                  "lineHeight": 1,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 96,
+                  "fontWeight": "bold",
+                  "letterSpacing": -4
+                },
+                {
+                  "type": "text",
+                  "id": "PnUPc",
+                  "x": 0,
+                  "y": 415,
+                  "name": "T3",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container(1000)",
+                  "content": "industry standards.",
+                  "lineHeight": 1,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 96,
+                  "fontWeight": "bold",
+                  "letterSpacing": -4
+                },
+                {
+                  "type": "text",
+                  "id": "Z3MFs",
+                  "x": 150,
+                  "y": 543,
+                  "name": "HeroSub",
+                  "fill": "#888888",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "For brands that refuse to blend in. We combine strategic foresight with uncompromising aesthetic precision to build websites that lead categories.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xFEGs",
+              "name": "HeroVisual",
+              "width": "fill_container",
+              "height": 800,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1771623073046.png",
+                "mode": "fill"
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "n7haZ",
+          "name": "PremiumServices",
+          "width": "fill_container",
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 120,
+          "padding": [
+            160,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "LAHJ0",
+              "name": "SHead",
+              "width": 800,
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wLmQm",
+                  "name": "STag",
+                  "fill": "#555555",
+                  "content": "OUR EXPERTISE",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "bold",
+                  "letterSpacing": 4
+                },
+                {
+                  "type": "text",
+                  "id": "nvfwA",
+                  "name": "STitle",
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "We don't do templates. We do completely custom, high-craft engineering for brands that matter.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Inter",
+                  "fontSize": 48,
+                  "fontWeight": "bold",
+                  "letterSpacing": -2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zyLTZ",
+              "name": "SGrid",
+              "width": "fill_container",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mEpYZ",
+                  "name": "S1",
+                  "width": "fill_container",
+                  "fill": "#050505",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 64,
+                  "padding": [
+                    64,
+                    48
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oplU6",
+                      "name": "S1No",
+                      "fill": "#444444",
+                      "content": "01",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YXYdG",
+                      "name": "S1T",
+                      "fill": "#FFFFFF",
+                      "content": "Interface Design",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1
+                    },
+                    {
+                      "type": "text",
+                      "id": "X5ecP",
+                      "name": "S1D",
+                      "fill": "#888888",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Architecting visual systems that are as functionally robust as they are aesthetically uncompromising.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7ElOP",
+                  "name": "S2",
+                  "width": "fill_container",
+                  "fill": "#050505",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 64,
+                  "padding": [
+                    64,
+                    48
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "432OF",
+                      "name": "S2No",
+                      "fill": "#444444",
+                      "content": "02",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QVl4P",
+                      "name": "S2T",
+                      "fill": "#FFFFFF",
+                      "content": "Frontend Engineering",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "bold",
+                      "letterSpacing": -1
+                    },
+                    {
+                      "type": "text",
+                      "id": "9bqhQ",
+                      "name": "S2D",
+                      "fill": "#888888",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Delivering performant, accessible, and motion-rich experiences using the bleeding edge of web technologies.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FDTnL",
+          "name": "PremiumWork",
+          "width": "fill_container",
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 80,
+          "padding": [
+            160,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "5Q2du",
+              "name": "WHead",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "GGVep",
+                  "name": "WTitle",
+                  "fill": "#FFFFFF",
+                  "content": "Selected Work",
+                  "fontFamily": "Inter",
+                  "fontSize": 64,
+                  "fontWeight": "bold",
+                  "letterSpacing": -3
+                },
+                {
+                  "type": "frame",
+                  "id": "KZ3ev",
+                  "name": "WBtn",
+                  "cornerRadius": 100,
+                  "padding": [
+                    16,
+                    32
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7aNfp",
+                      "name": "WBtnT",
+                      "fill": "#FFFFFF",
+                      "content": "View Archive",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ObqKb",
+              "name": "WGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 120,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zohel",
+                  "name": "W1C",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YTKhg",
+                      "name": "W1Img",
+                      "width": "fill_container",
+                      "height": 800,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771623114271.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NBqH2",
+                      "name": "W1B",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QkH11",
+                          "name": "W1Name",
+                          "fill": "#FFFFFF",
+                          "content": "Monolith Architecture",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "bold",
+                          "letterSpacing": -1
+                        },
+                        {
+                          "type": "text",
+                          "id": "PQqvc",
+                          "name": "W1Tag",
+                          "fill": "#888888",
+                          "content": "Web Experience",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

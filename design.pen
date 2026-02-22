@@ -1,0 +1,886 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "9xsDG",
+      "x": 0,
+      "y": 0,
+      "name": "Section: Hero",
+      "width": 1440,
+      "height": 900,
+      "fill": [
+        "#050505",
+        {
+          "type": "mesh_gradient",
+          "opacity": 0.4,
+          "enabled": true,
+          "columns": 2,
+          "rows": 2,
+          "colors": [
+            "#2d0e5e",
+            "#0a0a0b",
+            "#121212",
+            "#1f68f9"
+          ],
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "layout": "vertical",
+      "padding": 80,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "iUslB",
+          "name": "NavBar",
+          "width": "fill_container",
+          "height": 80,
+          "padding": [
+            0,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "9laA4",
+              "name": "logo",
+              "fill": "#FFFFFF",
+              "content": "SQUADRA.",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "frame",
+              "id": "57agi",
+              "name": "nav_links",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "637M4",
+                  "name": "link1",
+                  "fill": "#AAAAAA",
+                  "content": "Work",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "HWxxB",
+                  "name": "link2",
+                  "fill": "#AAAAAA",
+                  "content": "Services",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Vpptk",
+                  "name": "link3",
+                  "fill": "#AAAAAA",
+                  "content": "Approach",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xtaiD",
+              "name": "Button",
+              "height": 48,
+              "fill": "#1f68f9",
+              "cornerRadius": 100,
+              "padding": [
+                0,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "XaEEz",
+                  "name": "cta_text",
+                  "fill": "#FFFFFF",
+                  "content": "Start a Project",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "MEDIUM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RBdxT",
+          "name": "hero_content",
+          "layout": "vertical",
+          "gap": 24,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "AWCXt",
+              "name": "headline",
+              "fill": "#FFFFFF",
+              "content": "WE CRAFT\nDIGITAL LEGACIES",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 96,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "text",
+              "id": "erc8b",
+              "name": "subheadline",
+              "fill": "#888888",
+              "content": "A premium boutique agency for world-class web experiences.",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "z8qLg",
+          "name": "Hero Visual",
+          "width": 800,
+          "height": 400,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1771667408162.png",
+            "mode": "fill"
+          },
+          "cornerRadius": 24,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#1f68f933",
+            "blur": 100
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "DvNeu",
+      "x": 0,
+      "y": 900,
+      "name": "Section: Portfolio",
+      "width": 1440,
+      "height": 1200,
+      "fill": "#050505",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": 100,
+      "children": [
+        {
+          "type": "frame",
+          "id": "feMbT",
+          "name": "port_header",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "zWQjY",
+              "name": "port_title",
+              "fill": "#1f68f9",
+              "content": "FEATURED WORK",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "text",
+              "id": "IIN1Z",
+              "name": "port_desc",
+              "fill": "#FFFFFF",
+              "content": "Pushing the boundaries of the digital web.",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "MEDIUM"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "YzeBg",
+          "name": "Bento Grid",
+          "width": "fill_container",
+          "height": 800,
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "5JASq",
+              "name": "col1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IptS7",
+                  "name": "Project 1",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 500,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667425543.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MAxbb",
+                      "name": "Info",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#00000088",
+                      "effect": {
+                        "type": "background_blur",
+                        "radius": 20
+                      },
+                      "layout": "vertical",
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Bxlll",
+                          "name": "card1_title",
+                          "fill": "#FFFFFF",
+                          "content": "AURELIUS YACHTS",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "BOLD"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fkzFy",
+                  "name": "Project 2",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 276,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667432958.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k38im",
+              "name": "col2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "T5gET",
+                  "name": "Project 3",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 350,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667440793.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                },
+                {
+                  "type": "frame",
+                  "id": "istrJ",
+                  "name": "Project 4",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 426,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667448230.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "0zpUZ",
+      "x": 0,
+      "y": 900,
+      "name": "Section: Portfolio",
+      "width": 1440,
+      "height": 1200,
+      "fill": "#050505",
+      "layout": "vertical",
+      "gap": 60,
+      "padding": 100,
+      "children": [
+        {
+          "type": "frame",
+          "id": "eQ5CN",
+          "name": "port_header",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "kYmpo",
+              "name": "port_title",
+              "fill": "#1f68f9",
+              "content": "FEATURED WORK",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "text",
+              "id": "5adUu",
+              "name": "port_desc",
+              "fill": "#FFFFFF",
+              "content": "Pushing the boundaries of the digital web.",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "MEDIUM"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hlZvW",
+          "name": "Bento Grid",
+          "width": "fill_container",
+          "height": 800,
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "aAPsw",
+              "name": "col1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NSCSl",
+                  "name": "Project 1",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 500,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667464688.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VZ9AV",
+                      "name": "Info",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#00000088",
+                      "effect": {
+                        "type": "background_blur",
+                        "radius": 20
+                      },
+                      "layout": "vertical",
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dSF8L",
+                          "name": "card1_title",
+                          "fill": "#FFFFFF",
+                          "content": "AURELIUS YACHTS",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "BOLD"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8vie1",
+                  "name": "Project 2",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 276,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667471661.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RKWPA",
+              "name": "col2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "toEL3",
+                  "name": "Project 3",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 350,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667482054.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                },
+                {
+                  "type": "frame",
+                  "id": "WmBJG",
+                  "name": "Project 4",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 426,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/generated-1771667489635.png",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "LJKCg",
+      "x": 0,
+      "y": 2100,
+      "name": "Section: Services",
+      "width": 1440,
+      "height": 800,
+      "fill": "#050505",
+      "layout": "vertical",
+      "gap": 80,
+      "padding": 100,
+      "children": [
+        {
+          "type": "frame",
+          "id": "2NsUK",
+          "name": "serv_header",
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "mFSyQ",
+              "name": "serv_title",
+              "fill": "#1f68f9",
+              "content": "OUR EXPERTISE",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "text",
+              "id": "I0MaR",
+              "name": "serv_desc",
+              "fill": "#FFFFFF",
+              "content": "End-to-End Digital Excellence",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "MEDIUM"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qWJHs",
+          "name": "Services Grid",
+          "width": "fill_container",
+          "gap": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "QcYKc",
+              "name": "Service Card",
+              "width": "fill_container",
+              "height": 400,
+              "fill": "#121212",
+              "cornerRadius": 32,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#ffffff11"
+              },
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 40,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "oTHVb",
+                  "name": "i1",
+                  "width": 48,
+                  "height": 48,
+                  "iconFontName": "layers",
+                  "iconFontFamily": "lucide",
+                  "fill": "#1f68f9"
+                },
+                {
+                  "type": "text",
+                  "id": "z733H",
+                  "name": "t1",
+                  "fill": "#FFFFFF",
+                  "content": "Strategy",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "BOLD"
+                },
+                {
+                  "type": "text",
+                  "id": "ktl6p",
+                  "name": "d1",
+                  "fill": "#888888",
+                  "content": "Defining the digital path for tomorrow's market leaders.",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "a4HXw",
+              "name": "Service Card",
+              "width": "fill_container",
+              "height": 400,
+              "fill": "#121212",
+              "cornerRadius": 32,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#ffffff11"
+              },
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 40,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "PvgWM",
+                  "name": "i2",
+                  "width": 48,
+                  "height": 48,
+                  "iconFontName": "framer",
+                  "iconFontFamily": "lucide",
+                  "fill": "#1f68f9"
+                },
+                {
+                  "type": "text",
+                  "id": "P35SR",
+                  "name": "t2",
+                  "fill": "#FFFFFF",
+                  "content": "Design",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "BOLD"
+                },
+                {
+                  "type": "text",
+                  "id": "Oa1QL",
+                  "name": "d2",
+                  "fill": "#888888",
+                  "content": "Creating visually stunning and highly intuitive interfaces.",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pRXWP",
+              "name": "Service Card",
+              "width": "fill_container",
+              "height": 400,
+              "fill": "#121212",
+              "cornerRadius": 32,
+              "stroke": {
+                "thickness": 1,
+                "fill": "#ffffff11"
+              },
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 40,
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "Dx0cS",
+                  "name": "i3",
+                  "width": 48,
+                  "height": 48,
+                  "iconFontName": "code",
+                  "iconFontFamily": "lucide",
+                  "fill": "#1f68f9"
+                },
+                {
+                  "type": "text",
+                  "id": "FRSfH",
+                  "name": "t3",
+                  "fill": "#FFFFFF",
+                  "content": "Development",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "BOLD"
+                },
+                {
+                  "type": "text",
+                  "id": "7GuA4",
+                  "name": "d3",
+                  "fill": "#888888",
+                  "content": "Building robust, scalable, and high-performance solutions.",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "vKIv6",
+      "x": 0,
+      "y": 2900,
+      "name": "Section: Contact",
+      "width": 1440,
+      "height": 600,
+      "fill": "#050505",
+      "layout": "vertical",
+      "padding": 100,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "qTR4R",
+          "name": "contact_card",
+          "width": 1000,
+          "height": 400,
+          "fill": "#1f68f9",
+          "cornerRadius": 40,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#1f68f944",
+            "blur": 100
+          },
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 60,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "X0D5C",
+              "name": "cta_headline",
+              "fill": "#FFFFFF",
+              "content": "READY TO START YOUR\nDIGITAL JOURNEY?",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 56,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "frame",
+              "id": "wBxHD",
+              "name": "cta_btn2",
+              "height": 64,
+              "fill": "#FFFFFF",
+              "cornerRadius": 100,
+              "padding": [
+                0,
+                48
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gpAZB",
+                  "name": "cta_text2",
+                  "fill": "#1f68f9",
+                  "content": "Let's Talk",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "BOLD"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "cbe0a",
+      "x": 0,
+      "y": 3500,
+      "name": "Footer",
+      "width": 1440,
+      "height": 300,
+      "fill": "#050505",
+      "layout": "vertical",
+      "gap": 40,
+      "padding": [
+        60,
+        100
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "hreUB",
+          "name": "foot_top",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "v2a6o",
+              "name": "foot_logo",
+              "fill": "#FFFFFF",
+              "content": "SQUADRA.",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "BOLD"
+            },
+            {
+              "type": "frame",
+              "id": "S4FwV",
+              "name": "foot_nav",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xt0zQ",
+                  "name": "fn1",
+                  "fill": "#888888",
+                  "content": "Twitter",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "u6GBf",
+                  "name": "fn2",
+                  "fill": "#888888",
+                  "content": "LinkedIn",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "mS2Ly",
+                  "name": "fn3",
+                  "fill": "#888888",
+                  "content": "Dribbble",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QfeKZ",
+          "name": "foot_bottom",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "ierqF",
+              "name": "copyright",
+              "fill": "#444444",
+              "content": "© 2025 SQUADRA STUDIO. ALL RIGHTS RESERVED.",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
